@@ -13,7 +13,7 @@ Early-career product and data analyst interested in customer behavior, product d
   <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/MySQL.svg" alt="MySQL" width="52" height="52" />
   <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/SQLite.svg" alt="SQLite" width="52" height="52" />
   <img src="https://cdn.simpleicons.org/googlebigquery" alt="BigQuery" width="52" height="52" />
-  <img src="https://cdn.jsdelivr.net/npm/@thesvg/icons/icons/tableau.svg" alt="Tableau" width="52" height="52" />
+  <img src="https://devicons.io/devicons/icons/tableau-icon.svg" alt="Tableau" width="52" height="52" />
   <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/Power%20BI.svg" alt="Power BI" width="52" height="52" />
   <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/Excel.svg" alt="Excel" width="52" height="52" />
   <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/Github.svg" alt="GitHub" width="52" height="52" />
