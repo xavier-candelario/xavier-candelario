@@ -7,9 +7,18 @@ Early-career product and data analyst interested in customer behavior, product d
 ## Main skills
 
 <p align="center">
-  <img src="https://skill-icons-v2.vercel.app/api/icons?i=python,postgresql,mysql,sqlite,bigquery,tableau,pbi,excel,github&amp;theme=light&amp;perline=10" alt="Python, PostgreSQL, MySQL, SQLite, BigQuery, Tableau, Power BI, Excel, and GitHub">
-  <img src="https://cdn.simpleicons.org/qualtrics/00B4EF" width="48" height="48" alt="Qualtrics">
-  <img src="https://api.iconify.design/tabler/sql.svg?color=%230066cc" width="48" height="48" alt="SQL">
+  <img src="https://cdn.simpleicons.org/python/cba6f7" width="36" alt="Python">
+  <img src="https://cdn.simpleicons.org/postgresql/cba6f7" width="36" alt="PostgreSQL">
+  <img src="https://cdn.simpleicons.org/mysql/cba6f7" width="36" alt="MySQL">
+  <img src="https://cdn.simpleicons.org/sqlite/cba6f7" width="36" alt="SQLite">
+  <img src="https://cdn.simpleicons.org/googlebigquery/cba6f7" width="36" alt="BigQuery">
+  <img src="https://cdn.simpleicons.org/tableau/cba6f7" width="36" alt="Tableau">
+  <img src="https://cdn.simpleicons.org/powerbi/cba6f7" width="36" alt="Power BI">
+  <img src="https://cdn.simpleicons.org/microsoftexcel/cba6f7" width="36" alt="Excel">
+  <img src="https://cdn.simpleicons.org/github/cba6f7" width="36" alt="GitHub">
+  <img src="https://cdn.simpleicons.org/qualtrics/cba6f7" width="36" alt="Qualtrics">
+  <img src="https://api.iconify.design/tabler/sql.svg?color=%23cba6f7" width="36" alt="SQL">
+  <img src="https://api.iconify.design/devicon-plain/codex.svg?color=%23cba6f7" width="36" alt="Codex">
 </p>
 
 Product analytics · Customer research · ETL · Survey analysis · GitHub REST API
