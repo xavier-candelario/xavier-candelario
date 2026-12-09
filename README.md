@@ -7,18 +7,18 @@ Early-career product and data analyst interested in customer behavior, product d
 ## Main skills
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/python" width="36" alt="Python">
-  <img src="https://cdn.simpleicons.org/postgresql" width="36" alt="PostgreSQL">
-  <img src="https://cdn.simpleicons.org/mysql" width="36" alt="MySQL">
-  <img src="https://cdn.simpleicons.org/sqlite" width="36" alt="SQLite">
-  <img src="https://cdn.simpleicons.org/googlebigquery" width="36" alt="BigQuery">
-  <img src="https://cdn.simpleicons.org/tableau" width="36" alt="Tableau">
-  <img src="https://cdn.simpleicons.org/powerbi" width="36" alt="Power BI">
-  <img src="https://cdn.simpleicons.org/microsoftexcel" width="36" alt="Excel">
-  <img src="https://cdn.simpleicons.org/github" width="36" alt="GitHub">
-  <img src="https://cdn.simpleicons.org/qualtrics" width="36" alt="Qualtrics">
-  <img src="https://api.iconify.design/tabler/sql.svg" width="36" alt="SQL">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codex/codex-original.svg" width="36" alt="Codex">
+  <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/Python.svg" alt="Python" width="52" height="52" />
+  <img src="https://api.iconify.design/tabler/sql.svg?color=%23000000" alt="SQL" width="52" height="52" />
+  <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/PostgreSQL.svg" alt="PostgreSQL" width="52" height="52" />
+  <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/MySQL.svg" alt="MySQL" width="52" height="52" />
+  <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/SQLite.svg" alt="SQLite" width="52" height="52" />
+  <img src="https://cdn.simpleicons.org/googlebigquery" alt="BigQuery" width="52" height="52" />
+  <img src="https://cdn.simpleicons.org/tableau" alt="Tableau" width="52" height="52" />
+  <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/Power%20BI.svg" alt="Power BI" width="52" height="52" />
+  <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/Excel.svg" alt="Excel" width="52" height="52" />
+  <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/Github.svg" alt="GitHub" width="52" height="52" />
+  <img src="https://cdn.simpleicons.org/qualtrics" alt="Qualtrics" width="52" height="52" />
+  <img src="https://github.com/gui-bus/TechIcons/blob/main/Light/Codex.svg" alt="Codex" width="52" height="52" />
 </p>
 
 Product analytics · Customer research · ETL · Survey analysis · GitHub REST API
