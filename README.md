@@ -6,15 +6,10 @@ Early-career product and data analyst interested in customer behavior, product d
 
 ## Main skills
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL">
-  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau">
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
-  <img src="https://img.shields.io/badge/Qualtrics-00B4EF?style=for-the-badge" alt="Qualtrics">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<p align="center">
+  <img src="https://skill-icons-v2.vercel.app/api/icons?i=python,postgresql,mysql,sqlite,bigquery,tableau,pbi,excel,git,github&amp;theme=light&amp;perline=10" alt="Python, PostgreSQL, MySQL, SQLite, BigQuery, Tableau, Power BI, Excel, Git, and GitHub">
+  <img src="https://cdn.simpleicons.org/qualtrics/00B4EF" width="48" height="48" alt="Qualtrics">
+  <img src="https://api.iconify.design/tabler/sql.svg?color=%230066cc" width="48" height="48" alt="SQL">
 </p>
 
 Product analytics · Customer research · ETL · Survey analysis · GitHub REST API
